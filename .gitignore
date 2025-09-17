@@ -1,0 +1,8 @@
+# ignore the backup directory
+*-backups/
+
+\#auto_saved_files\#
+
+~*.*.lck
+
+outputs/
