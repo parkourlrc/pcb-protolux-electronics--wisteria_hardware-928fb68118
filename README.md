@@ -7,6 +7,9 @@ PCB layouts for the Wisteria board.
 The companion software that runs on the badge can be found
 [here](https://github.com/protolux-electronics/name_badge)
 
+![Two Wisteria devices](assets/outside.jpg)
+![Inside view of the Wisteria circuit board and battery](assets/inside.jpg)
+
 ## Features
 
 - E-ink display
