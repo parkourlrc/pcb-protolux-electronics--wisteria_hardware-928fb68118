@@ -12,7 +12,7 @@ The companion software that runs on the badge can be found
 
 ## Features
 
-- E-ink display
+- 4.2" e-ink display
 - Allwinner T113-S4 processor
 - 8 hour battery life
 - USB-C charging
@@ -24,11 +24,13 @@ If you already have a Wisteria board from Goatmire, go to the
 instructions on building firmware, flashing the chip and customizing your
 device.
 
-If you do not have a board, visit the Releases section of this repository to
-download the hardware files. These can be manufactured and assembled through the
-PCB fabrication service of your choice. Note that some parts, including the
-e-ink display, batteries, and Wi-Fi module, are customized components and may be
-difficult to obtain in small quantities.
+If you do not have a board, visit the
+[releases](https://github.com/protolux-electronics/wisteria_hardware/releases)
+section of this repository to download the hardware files. These can be
+manufactured and assembled through the PCB fabrication service of your choice.
+Note that some parts, including the e-ink display, batteries, and Wi-Fi module,
+are custom-ordered components and may be difficult to obtain in small
+quantities.
 
 To modify the hardware, clone this repository and open the project in KiCad 9 or
 later.
