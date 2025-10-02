@@ -7027,6 +7027,15 @@
 				(hide yes)
 			)
 		)
+		(property "Manufacturer" "Fn-Link"
+			(at 147.32 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "4"
 			(uuid "a413f304-46ad-4d4c-a3da-8a7b6a50c133")
 		)

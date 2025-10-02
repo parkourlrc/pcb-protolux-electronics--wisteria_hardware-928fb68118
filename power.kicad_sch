@@ -6992,7 +6992,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "TI"
+		(property "Manufacturer" "Texas Insturments"
 			(at 85.09 153.67 0)
 			(effects
 				(font
@@ -8750,7 +8750,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "TI"
+		(property "Manufacturer" "Texas Insturments"
 			(at 85.09 106.68 0)
 			(effects
 				(font

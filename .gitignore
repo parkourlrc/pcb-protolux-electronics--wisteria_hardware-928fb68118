@@ -6,3 +6,5 @@
 ~*.*.lck
 
 outputs/
+production/
+fabrication-toolkit-options.json
