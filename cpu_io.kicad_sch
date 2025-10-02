@@ -4,6 +4,14 @@
 	(generator_version "9.0")
 	(uuid "2b9ae122-81d5-4e72-b627-0864c408a3a4")
 	(paper "A4")
+	(title_block
+		(title "Project Wisteria")
+		(rev "v0.2")
+		(company "Protolux Electronics SARL-S")
+		(comment 1 "Designed by Gus Workman")
+		(comment 3 "Designed by Gus Workman")
+		(comment 4 "Pre-release")
+	)
 	(lib_symbols
 		(symbol "Connector:TestPoint"
 			(pin_numbers

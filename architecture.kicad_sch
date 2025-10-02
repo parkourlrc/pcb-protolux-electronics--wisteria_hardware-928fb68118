@@ -4,6 +4,14 @@
 	(generator_version "9.0")
 	(uuid "74387e87-faa5-405c-bc80-bd436facfcd3")
 	(paper "A4")
+	(title_block
+		(title "Project Wisteria")
+		(rev "v0.2")
+		(company "Protolux Electronics SARL-S")
+		(comment 1 "Designed by Gus Workman")
+		(comment 3 "Designed by Gus Workman")
+		(comment 4 "Pre-release")
+	)
 	(lib_symbols
 		(symbol "power:+3V3"
 			(power)
@@ -1716,7 +1724,7 @@
 		(instances
 			(project "trellis_epd"
 				(path "/55693af1-c8f0-45f8-81aa-523cc48490c0/59ce12e5-a282-4a91-b798-941455026f14"
-					(page "11")
+					(page "10")
 				)
 			)
 		)

@@ -4,5 +4,24 @@
 	(generator_version "9.0")
 	(uuid "74387e87-faa5-405c-bc80-bd436facfcd3")
 	(paper "A4")
+	(title_block
+		(title "Project Wisteria")
+		(rev "v0.2")
+		(company "Protolux Electronics SARL-S")
+		(comment 1 "Designed by Gus Workman")
+		(comment 3 "Designed by Gus Workman")
+		(comment 4 "Pre-release")
+	)
 	(lib_symbols)
+	(text "TODO"
+		(exclude_from_sim no)
+		(at 142.24 104.14 0)
+		(effects
+			(font
+				(face "New Amsterdam")
+				(size 5.08 5.08)
+			)
+		)
+		(uuid "f21ac1da-84e5-4f2e-a3e2-dd5d0e0aa755")
+	)
 )
