@@ -1,0 +1,53 @@
+# Wisteria Hardware
+
+Wisteria is a Nerves-powered e-ink name badge developed for the Goatmire
+Conference. This repository contains the hardware design files, schematics, and
+PCB layouts for the Wisteria board.
+
+The companion software that runs on the badge can be found
+[here](https://github.com/protolux-electronics/name_badge)
+
+## Features
+
+- E-ink display
+- Allwinner T113-S4 processor
+- 8 hour battery life
+- USB-C charging
+
+## Getting Started
+
+If you already have a Wisteria board from Goatmire, go to the
+[software repository](https://github.com/protolux-electronics/name_badge) for
+instructions on building firmware, flashing the chip and customizing your
+device.
+
+If you do not have a board, visit the Releases section of this repository to
+download the hardware files. These can be manufactured and assembled through the
+PCB fabrication service of your choice. Note that some parts, including the
+e-ink display, batteries, and Wi-Fi module, are customized components and may be
+difficult to obtain in small quantities.
+
+To modify the hardware, clone this repository and open the project in KiCad 9 or
+later.
+
+Mechanical files are provided in the `mechanical/` directory. These include STEP
+models for designing and printing custom cases.
+
+## Known Issues
+
+USB-C power and data is not supported when connecting a USB Power Delivery (PD)
+adapter or power source while the board is powered on. To mitigate this, restart
+the name badge by moving the power switch "OFF" then "ON" after plugging in a
+USB-C cable. The reason for this is currently unknown.
+
+## License
+
+Wisteria hardware designs are released under the CERN-OHL-S license. See the
+LICENSE file for details.
+
+## Acknowledgments
+
+Special thanks to Lars Wikman for organizing the Goatmire conference and
+supporting this project, Tigris for providing the funding to manufacture 200
+devices for conference attendees, and Frank Hunleth for helping to bring up
+Nerves on the T113-S4 CPU.
