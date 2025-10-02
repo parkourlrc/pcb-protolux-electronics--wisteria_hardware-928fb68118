@@ -6,10 +6,10 @@
 	(paper "A4")
 	(title_block
 		(title "Project Wisteria")
+		(date "2025-10-02")
 		(rev "v0.2")
-		(company "Protolux Electronics SARL-S")
+		(company "Protolux Electronics (https://protolux.io)")
 		(comment 1 "Designed by Gus Workman")
-		(comment 4 "Pre-release")
 	)
 	(lib_symbols)
 	(text "5"
@@ -78,7 +78,7 @@
 		)
 		(uuid "2f43ed7c-b178-4272-b1c6-7139655556c2")
 	)
-	(text "Project Wisteria"
+	(text "Wisteria"
 		(exclude_from_sim no)
 		(at 35.56 38.1 0)
 		(effects
@@ -468265,7 +468265,7 @@
 			)
 		)
 		(instances
-			(project "trellis_epd"
+			(project "wisteria"
 				(path "/55693af1-c8f0-45f8-81aa-523cc48490c0"
 					(page "2")
 				)
@@ -468307,7 +468307,7 @@
 			)
 		)
 		(instances
-			(project "trellis_epd"
+			(project "wisteria"
 				(path "/55693af1-c8f0-45f8-81aa-523cc48490c0"
 					(page "3")
 				)

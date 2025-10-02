@@ -6,11 +6,10 @@
 	(paper "A4")
 	(title_block
 		(title "Project Wisteria")
+		(date "2025-10-02")
 		(rev "v0.2")
-		(company "Protolux Electronics SARL-S")
+		(company "Protolux Electronics (https://protolux.io)")
 		(comment 1 "Designed by Gus Workman")
-		(comment 3 "Designed by Gus Workman")
-		(comment 4 "Pre-release")
 	)
 	(lib_symbols
 		(symbol "Connector:TestPoint"
@@ -3480,6 +3479,26 @@
 			)
 		)
 		(uuid "636558ef-34d3-4539-83f6-9bbcc329178a")
+	)
+	(text "User buttons"
+		(exclude_from_sim no)
+		(at 48.26 162.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "66b9e280-7938-4aaa-8792-09b600797617")
+	)
+	(text "User LEDs"
+		(exclude_from_sim no)
+		(at 236.22 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "a3ddf44e-6fba-4bd3-be79-fb971527b2ef")
 	)
 	(junction
 		(at 45.72 132.08)

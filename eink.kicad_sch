@@ -6,11 +6,10 @@
 	(paper "A4")
 	(title_block
 		(title "Project Wisteria")
+		(date "2025-10-02")
 		(rev "v0.2")
-		(company "Protolux Electronics SARL-S")
+		(company "Protolux Electronics (https://protolux.io)")
 		(comment 1 "Designed by Gus Workman")
-		(comment 3 "Designed by Gus Workman")
-		(comment 4 "Pre-release")
 	)
 	(lib_symbols
 		(symbol "Connector_Generic:Conn_01x24"
@@ -1762,6 +1761,17 @@
 			)
 			(embedded_fonts no)
 		)
+	)
+	(text "E-ink uses an external boost converter circuit. Follows \nmanufacturer recommend application circuit"
+		(exclude_from_sim no)
+		(at 82.55 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "68d1e714-9f17-40d6-b43e-1df5c8bd55ba")
 	)
 	(junction
 		(at 175.26 120.65)

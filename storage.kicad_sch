@@ -6,11 +6,10 @@
 	(paper "A4")
 	(title_block
 		(title "Project Wisteria")
+		(date "2025-10-02")
 		(rev "v0.2")
-		(company "Protolux Electronics SARL-S")
+		(company "Protolux Electronics (https://protolux.io)")
 		(comment 1 "Designed by Gus Workman")
-		(comment 3 "Designed by Gus Workman")
-		(comment 4 "Pre-release")
 	)
 	(lib_symbols
 		(symbol "74xGxx:74LVC1G08"
@@ -943,16 +942,27 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "This is an 8Gbit (1 GB) NAND flash chip - basically a solder-able SD card\n\nYou can replace it with an SD card connector, a larger-size NAND flash chip,\nor an eMMC (connected to SDC2 instead of SDC0). If using a different flash\nchip, just ensure the pinout is compatible and the protocol is SD2.0"
+	(text "This is an 4Gbit (512 MB) NAND flash chip - basically a solder-able SD card\n\nYou could replace it with an SD card connector, a larger-size NAND flash \nchip, or an eMMC (connected to SDC2 instead of SDC0). If using a different \nflash chip, just ensure the pinout is compatible and the protocol is SD2.0"
 		(exclude_from_sim no)
-		(at 147.32 125.73 0)
+		(at 147.32 121.92 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify left top)
 		)
 		(uuid "9840f8b0-7df8-440c-b914-a0b9fbe2c3af")
+	)
+	(text "This AND gate is used to disable the CLK signal\nwhen the FEL button is pressed. This allows for\nflashing firmware updates over USB"
+		(exclude_from_sim no)
+		(at 55.88 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "b9850b6a-7f5c-4e53-82d1-14b279b5de51")
 	)
 	(junction
 		(at 255.27 90.17)
@@ -967,13 +977,13 @@
 		(uuid "13aef410-03c7-4521-a3ec-91b7c54134cf")
 	)
 	(junction
-		(at 59.69 92.71)
+		(at 67.31 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1ec8229f-fe84-42bd-898b-63c87bf31d36")
 	)
 	(junction
-		(at 45.72 92.71)
+		(at 53.34 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3009fd6e-28ce-4d00-b683-4f3f67688105")
@@ -1009,7 +1019,7 @@
 		(uuid "aa586c89-f9de-4691-948e-d8be25be85c7")
 	)
 	(junction
-		(at 45.72 106.68)
+		(at 53.34 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b14ca761-d4fd-4e9f-87a9-82f509e73b79")
@@ -1120,7 +1130,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 82.55) (xy 45.72 85.09)
+			(xy 53.34 82.55) (xy 53.34 85.09)
 		)
 		(stroke
 			(width 0)
@@ -1160,7 +1170,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 90.17) (xy 45.72 92.71)
+			(xy 53.34 90.17) (xy 53.34 92.71)
 		)
 		(stroke
 			(width 0)
@@ -1180,7 +1190,7 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 90.17) (xy 147.32 90.17)
+			(xy 107.95 90.17) (xy 147.32 90.17)
 		)
 		(stroke
 			(width 0)
@@ -1250,7 +1260,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 87.63) (xy 72.39 87.63)
+			(xy 77.47 87.63) (xy 80.01 87.63)
 		)
 		(stroke
 			(width 0)
@@ -1320,7 +1330,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 92.71) (xy 59.69 97.79)
+			(xy 67.31 92.71) (xy 67.31 97.79)
 		)
 		(stroke
 			(width 0)
@@ -1410,7 +1420,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 77.47) (xy 87.63 80.01)
+			(xy 95.25 77.47) (xy 95.25 80.01)
 		)
 		(stroke
 			(width 0)
@@ -1430,7 +1440,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 92.71) (xy 45.72 95.25)
+			(xy 53.34 92.71) (xy 53.34 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1480,7 +1490,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 106.68) (xy 59.69 106.68)
+			(xy 53.34 106.68) (xy 67.31 106.68)
 		)
 		(stroke
 			(width 0)
@@ -1500,7 +1510,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 92.71) (xy 50.8 92.71)
+			(xy 53.34 92.71) (xy 58.42 92.71)
 		)
 		(stroke
 			(width 0)
@@ -1510,7 +1520,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 92.71) (xy 59.69 92.71)
+			(xy 63.5 92.71) (xy 67.31 92.71)
 		)
 		(stroke
 			(width 0)
@@ -1520,7 +1530,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 106.68) (xy 45.72 107.95)
+			(xy 53.34 106.68) (xy 53.34 107.95)
 		)
 		(stroke
 			(width 0)
@@ -1540,7 +1550,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 106.68) (xy 59.69 102.87)
+			(xy 67.31 106.68) (xy 67.31 102.87)
 		)
 		(stroke
 			(width 0)
@@ -1560,7 +1570,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 92.71) (xy 72.39 92.71)
+			(xy 67.31 92.71) (xy 80.01 92.71)
 		)
 		(stroke
 			(width 0)
@@ -1580,7 +1590,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 100.33) (xy 87.63 102.87)
+			(xy 95.25 100.33) (xy 95.25 102.87)
 		)
 		(stroke
 			(width 0)
@@ -1590,7 +1600,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 105.41) (xy 45.72 106.68)
+			(xy 53.34 105.41) (xy 53.34 106.68)
 		)
 		(stroke
 			(width 0)
@@ -1663,7 +1673,7 @@
 	)
 	(hierarchical_label "3V3"
 		(shape input)
-		(at 87.63 77.47 90)
+		(at 95.25 77.47 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1685,7 +1695,7 @@
 	)
 	(hierarchical_label "SD_CLK"
 		(shape input)
-		(at 69.85 87.63 180)
+		(at 77.47 87.63 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1707,7 +1717,7 @@
 	)
 	(hierarchical_label "3V3"
 		(shape input)
-		(at 45.72 82.55 90)
+		(at 53.34 82.55 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1751,7 +1761,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 45.72 100.33 90)
+		(at 53.34 100.33 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1760,7 +1770,7 @@
 		(fields_autoplaced yes)
 		(uuid "10233b58-847d-4eb7-adfd-fd2bbf99561c")
 		(property "Reference" "SW3"
-			(at 46.99 100.3299 90)
+			(at 54.61 100.3299 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1769,7 +1779,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 46.99 101.5999 90)
+			(at 54.61 101.5999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1779,7 +1789,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_SMD:SW_Push_SPST_NO_Alps_SKRK"
-			(at 40.64 100.33 0)
+			(at 48.26 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1788,7 +1798,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 40.64 100.33 0)
+			(at 48.26 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1797,7 +1807,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 45.72 100.33 0)
+			(at 53.34 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1806,7 +1816,7 @@
 			)
 		)
 		(property "MPN" "TSA010A2026B"
-			(at 45.72 100.33 90)
+			(at 53.34 100.33 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1815,7 +1825,7 @@
 			)
 		)
 		(property "LCSC" "C2888420"
-			(at 45.72 100.33 90)
+			(at 53.34 100.33 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1824,7 +1834,7 @@
 			)
 		)
 		(property "Manufacturer" "BZCN"
-			(at 45.72 100.33 90)
+			(at 53.34 100.33 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1849,7 +1859,7 @@
 	)
 	(symbol
 		(lib_id "74xGxx:74LVC1G08")
-		(at 87.63 90.17 0)
+		(at 95.25 90.17 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1858,7 +1868,7 @@
 		(fields_autoplaced yes)
 		(uuid "25f94d61-016d-4322-bd5a-557c8247f51b")
 		(property "Reference" "U8"
-			(at 101.6 83.7498 0)
+			(at 109.22 83.7498 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1866,7 +1876,7 @@
 			)
 		)
 		(property "Value" "SN74AHC1G08"
-			(at 101.6 86.2898 0)
+			(at 109.22 86.2898 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1874,7 +1884,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:Texas_R-PDSO-G5_DCK-5"
-			(at 87.63 90.17 0)
+			(at 95.25 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1883,7 +1893,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf"
-			(at 87.63 90.17 0)
+			(at 95.25 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1892,7 +1902,7 @@
 			)
 		)
 		(property "Description" "Single AND Gate, Low-Voltage CMOS"
-			(at 87.63 90.17 0)
+			(at 95.25 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1901,7 +1911,7 @@
 			)
 		)
 		(property "MPN" "SN74AHC1G08DCKR"
-			(at 87.63 90.17 0)
+			(at 95.25 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1910,7 +1920,7 @@
 			)
 		)
 		(property "LCSC" "C122838"
-			(at 87.63 90.17 0)
+			(at 95.25 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1919,7 +1929,7 @@
 			)
 		)
 		(property "Manufacturer" "TI"
-			(at 87.63 90.17 0)
+			(at 95.25 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1953,7 +1963,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 59.69 100.33 0)
+		(at 67.31 100.33 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1962,7 +1972,7 @@
 		(fields_autoplaced yes)
 		(uuid "33530dba-8e45-4830-a5fa-779835d317e4")
 		(property "Reference" "C45"
-			(at 62.23 99.0662 0)
+			(at 69.85 99.0662 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1971,7 +1981,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 62.23 101.6062 0)
+			(at 69.85 101.6062 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1980,7 +1990,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 59.69 100.33 0)
+			(at 67.31 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1989,7 +1999,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 59.69 100.33 0)
+			(at 67.31 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1998,7 +2008,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 59.69 100.33 0)
+			(at 67.31 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2007,7 +2017,7 @@
 			)
 		)
 		(property "LCSC" "C307331"
-			(at 59.69 100.33 0)
+			(at 67.31 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2016,7 +2026,7 @@
 			)
 		)
 		(property "MPN" "CL05B104KB54PNC"
-			(at 59.69 100.33 0)
+			(at 67.31 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2025,7 +2035,7 @@
 			)
 		)
 		(property "DigiKey" ""
-			(at 59.69 100.33 0)
+			(at 67.31 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2517,7 +2527,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 53.34 92.71 270)
+		(at 60.96 92.71 270)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2527,7 +2537,7 @@
 		(fields_autoplaced yes)
 		(uuid "72b83eee-2bc7-4029-bc2a-bb24904f0011")
 		(property "Reference" "R31"
-			(at 53.34 87.63 90)
+			(at 60.96 87.63 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2535,7 +2545,7 @@
 			)
 		)
 		(property "Value" "5k1"
-			(at 53.34 90.17 90)
+			(at 60.96 90.17 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2543,7 +2553,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 53.34 92.71 0)
+			(at 60.96 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2552,7 +2562,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 53.34 92.71 0)
+			(at 60.96 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2561,7 +2571,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 53.34 92.71 0)
+			(at 60.96 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2570,7 +2580,7 @@
 			)
 		)
 		(property "LCSC" "C25905"
-			(at 53.34 92.71 0)
+			(at 60.96 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2579,7 +2589,7 @@
 			)
 		)
 		(property "MPN" "0402WGF5101TCE"
-			(at 53.34 92.71 0)
+			(at 60.96 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2588,7 +2598,7 @@
 			)
 		)
 		(property "DigiKey" ""
-			(at 53.34 92.71 0)
+			(at 60.96 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2873,7 +2883,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 45.72 107.95 0)
+		(at 53.34 107.95 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2882,7 +2892,7 @@
 		(fields_autoplaced yes)
 		(uuid "bce3ad8f-13a6-4a81-a951-e78f244afd9a")
 		(property "Reference" "#PWR047"
-			(at 45.72 114.3 0)
+			(at 53.34 114.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2891,7 +2901,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 45.72 113.03 0)
+			(at 53.34 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2899,7 +2909,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 45.72 107.95 0)
+			(at 53.34 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2908,7 +2918,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 107.95 0)
+			(at 53.34 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2917,7 +2927,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 45.72 107.95 0)
+			(at 53.34 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2939,7 +2949,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 45.72 87.63 0)
+		(at 53.34 87.63 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2949,7 +2959,7 @@
 		(fields_autoplaced yes)
 		(uuid "c5024e52-1ec9-4842-acf6-118277a78809")
 		(property "Reference" "R29"
-			(at 43.18 86.3599 0)
+			(at 50.8 86.3599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2958,7 +2968,7 @@
 			)
 		)
 		(property "Value" "5k1"
-			(at 43.18 88.8999 0)
+			(at 50.8 88.8999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2967,7 +2977,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 45.72 87.63 0)
+			(at 53.34 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2976,7 +2986,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 45.72 87.63 0)
+			(at 53.34 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2985,7 +2995,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 45.72 87.63 0)
+			(at 53.34 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2994,7 +3004,7 @@
 			)
 		)
 		(property "LCSC" "C25905"
-			(at 45.72 87.63 0)
+			(at 53.34 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3003,7 +3013,7 @@
 			)
 		)
 		(property "MPN" "0402WGF5101TCE"
-			(at 45.72 87.63 0)
+			(at 53.34 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3012,7 +3022,7 @@
 			)
 		)
 		(property "DigiKey" ""
-			(at 45.72 87.63 0)
+			(at 53.34 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3231,7 +3241,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 87.63 102.87 0)
+		(at 95.25 102.87 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3240,7 +3250,7 @@
 		(fields_autoplaced yes)
 		(uuid "d75274d5-8089-44a9-8faf-83abb63bfeb2")
 		(property "Reference" "#PWR045"
-			(at 87.63 109.22 0)
+			(at 95.25 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3249,7 +3259,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 87.63 107.95 0)
+			(at 95.25 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3257,7 +3267,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 87.63 102.87 0)
+			(at 95.25 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3266,7 +3276,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 87.63 102.87 0)
+			(at 95.25 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3275,7 +3285,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 87.63 102.87 0)
+			(at 95.25 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)

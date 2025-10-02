@@ -6,11 +6,10 @@
 	(paper "A4")
 	(title_block
 		(title "Project Wisteria")
+		(date "2025-10-02")
 		(rev "v0.2")
-		(company "Protolux Electronics SARL-S")
+		(company "Protolux Electronics (https://protolux.io)")
 		(comment 1 "Designed by Gus Workman")
-		(comment 3 "Designed by Gus Workman")
-		(comment 4 "Pre-release")
 	)
 	(lib_symbols
 		(symbol "Device:C_Small"
@@ -3375,6 +3374,16 @@
 			)
 			(embedded_fonts no)
 		)
+	)
+	(text "Reset button"
+		(exclude_from_sim no)
+		(at 228.6 146.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "478db2d6-910d-43b1-943b-2d0b9ebe3203")
 	)
 	(junction
 		(at 129.54 57.15)
