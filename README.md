@@ -14,7 +14,7 @@ The companion software that runs on the badge can be found
 
 - 4.2" e-ink display
 - Allwinner T113-S4 processor
-- 8 hour battery life
+- Approximately 8 hour battery life
 - USB-C charging
 
 ## Getting Started
@@ -47,8 +47,28 @@ USB-C cable. The reason for this is currently unknown.
 
 ## License
 
+Copyright 2025 by Protolux Electronics
+
 Wisteria hardware designs are released under the CERN-OHL-S license. See the
-LICENSE file for details.
+`LICENSE` file for full legal text. Generally, this means:
+
+You are permitted to:
+
+- Use, study, and modify the design files
+
+If you make changes:
+
+- You must release your modified design files under the same CERN-OHL-S license
+- You must clearly document the changes you made and identify yourself as the
+  modifier
+- You must provide access to the complete source files (schematics, PCB layouts,
+  mechanical, BOMs, etc.) for the version you distribute
+
+Commercial use:
+
+- You are free to produce and sell products derived from this design
+- However, if your version differs from the original, you must publish your
+  modified design files
 
 ## Acknowledgments
 

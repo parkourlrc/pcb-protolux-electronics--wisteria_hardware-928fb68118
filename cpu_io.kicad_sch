@@ -10,6 +10,8 @@
 		(rev "v0.2")
 		(company "Protolux Electronics (https://protolux.io)")
 		(comment 1 "Designed by Gus Workman")
+		(comment 3 "Licensed under CERN-OHL-S version 2")
+		(comment 4 "Copyright 2025 Protolux Electronics")
 	)
 	(lib_symbols
 		(symbol "Connector:TestPoint"

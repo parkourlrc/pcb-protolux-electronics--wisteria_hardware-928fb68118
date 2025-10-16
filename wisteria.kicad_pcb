@@ -7,6 +7,15 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "Project Wisteria")
+		(date "2025-10-02")
+		(rev "v0.2")
+		(company "Protolux Electronics (https://protolux.io)")
+		(comment 1 "Designed by Gus Workman")
+		(comment 3 "Licensed under CERN-OHL-S version 2")
+		(comment 4 "Copyright 2025 Protolux Electronics")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(4 "In1.Cu" signal)
@@ -54265,6 +54274,44 @@
 	(dimension
 		(type orthogonal)
 		(layer "User.1")
+		(uuid "55f8e13a-3ba7-4888-84ab-70ef25751c9b")
+		(pts
+			(xy 54.5 62.5) (xy 145.5 62.5)
+		)
+		(height -18.5)
+		(orientation 0)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 0)
+			(precision 4)
+			(suppress_zeroes yes)
+		)
+		(style
+			(thickness 0.1)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "91"
+			(at 100 42.85 0)
+			(layer "User.1")
+			(uuid "55f8e13a-3ba7-4888-84ab-70ef25751c9b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+	)
+	(dimension
+		(type orthogonal)
+		(layer "User.1")
 		(uuid "5a29f5fe-75ac-4591-b7f2-c3e25d1a2179")
 		(pts
 			(xy 142.999993 91) (xy 144.499993 61.500001)
@@ -54330,6 +54377,44 @@
 			(at 192.849993 90.3 90)
 			(layer "User.1")
 			(uuid "5d5450af-e246-402e-933a-c154942d4afc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+	)
+	(dimension
+		(type orthogonal)
+		(layer "User.1")
+		(uuid "788ee464-57d1-4b75-9457-43fd05cd7be2")
+		(pts
+			(xy 54.5 133.0858) (xy 54.9142 138.5)
+		)
+		(height -5.400007)
+		(orientation 1)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 0)
+			(precision 4)
+			(suppress_zeroes yes)
+		)
+		(style
+			(thickness 0.1)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "5.4142"
+			(at 47.949993 135.7929 90)
+			(layer "User.1")
+			(uuid "788ee464-57d1-4b75-9457-43fd05cd7be2")
 			(effects
 				(font
 					(size 1 1)
@@ -54417,6 +54502,44 @@
 	(dimension
 		(type orthogonal)
 		(layer "User.1")
+		(uuid "a445dfd1-787f-4866-8a7b-87d0e3e845fb")
+		(pts
+			(xy 55.5 61.5) (xy 54.9142 138.5)
+		)
+		(height -13.000007)
+		(orientation 1)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 0)
+			(precision 4)
+			(suppress_zeroes yes)
+		)
+		(style
+			(thickness 0.1)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "77"
+			(at 41.349993 100 90)
+			(layer "User.1")
+			(uuid "a445dfd1-787f-4866-8a7b-87d0e3e845fb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+	)
+	(dimension
+		(type orthogonal)
+		(layer "User.1")
 		(uuid "afc37373-5239-4e42-9161-45d189ad85b0")
 		(pts
 			(xy 142.999993 116.5) (xy 144.499993 61.500001)
@@ -54444,6 +54567,44 @@
 			(at 188.849993 89 90)
 			(layer "User.1")
 			(uuid "afc37373-5239-4e42-9161-45d189ad85b0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+	)
+	(dimension
+		(type orthogonal)
+		(layer "User.1")
+		(uuid "e1e642e0-5d7e-4e07-bea9-8e636f23e6f5")
+		(pts
+			(xy 52.41421 136) (xy 54.5 133.0858)
+		)
+		(height 5.7)
+		(orientation 0)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 0)
+			(precision 4)
+			(suppress_zeroes yes)
+		)
+		(style
+			(thickness 0.1)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "2.0858"
+			(at 53.457105 140.55 0)
+			(layer "User.1")
+			(uuid "e1e642e0-5d7e-4e07-bea9-8e636f23e6f5")
 			(effects
 				(font
 					(size 1 1)
