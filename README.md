@@ -47,7 +47,7 @@ USB-C cable. The reason for this is currently unknown.
 
 ## License
 
-Copyright 2025 by Protolux Electronics
+Copyright 2025 by Protolux Electronics SARL-S
 
 Wisteria hardware designs are released under the CERN-OHL-S license. See the
 `LICENSE` file for full legal text. Generally, this means:
@@ -69,6 +69,21 @@ Commercial use:
 - You are free to produce and sell products derived from this design
 - However, if your version differs from the original, you must publish your
   modified design files
+
+## Trademark and Logo Use
+
+The Nerves name and logo are trademarks of Nerves Project Authors. They are used
+with permission. See the Nerves Project
+[trademarks policy](https://nerves-project.org/trademarks/).
+
+The Protolux Electronics name and logo are trademarks of Protolux Electronics
+SARL-S.
+
+These marks are not licensed under the CERN-OHL-S license. You may not use the
+Protolux Electronics logo or trademarks on any modified versions of this
+hardware, on derivative products, or in any way that suggests endorsement or
+origin from Protolux Electronics, unless you have received prior written
+permission.
 
 ## Acknowledgments
 
