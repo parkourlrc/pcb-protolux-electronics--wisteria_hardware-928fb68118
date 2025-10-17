@@ -26,7 +26,8 @@ device.
 
 If you do not have a board, visit the
 [releases](https://github.com/protolux-electronics/wisteria_hardware/releases)
-section of this repository to download the hardware files. These can be
+section of this repository to download the hardware files. Although the files
+are exported in the required template format for JLCPCB assembly, they can be
 manufactured and assembled through the PCB fabrication service of your choice.
 Note that some parts, including the e-ink display, batteries, and Wi-Fi module,
 are custom-ordered components and may be difficult to obtain in small
