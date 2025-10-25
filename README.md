@@ -19,7 +19,7 @@ The companion software that runs on the badge can be found
 
 ## Getting Started
 
-If you already have a Wisteria board from Goatmire, go to the
+If you already have a Wisteria board from Goatmire 2025, go to the
 [software repository](https://github.com/protolux-electronics/name_badge) for
 instructions on building firmware, flashing the chip and customizing your
 device.
@@ -92,3 +92,11 @@ Special thanks to Lars Wikman for organizing the Goatmire conference and
 supporting this project, Tigris for providing the funding to manufacture 200
 devices for conference attendees, and Frank Hunleth for helping to bring up
 Nerves on the T113-S4 CPU.
+
+## Designed by Protolux Electronics
+
+Need help with your next embedded project? We're
+[Protolux Electronics](https://protolux.io), a Luxembourg-based consultancy
+which provides hardware and embedded software design services, as well as
+manufacturing support. We specialize in embedded solutions using Nerves and
+Elixir. Check us out at [https://protolux.io](https://protolux.io)
