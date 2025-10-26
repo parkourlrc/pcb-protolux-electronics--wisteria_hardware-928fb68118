@@ -95,8 +95,8 @@ Nerves on the T113-S4 CPU.
 
 ## Designed by Protolux Electronics
 
-Need help with your next embedded project? We're
-[Protolux Electronics](https://protolux.io), a Luxembourg-based consultancy
-which provides hardware and embedded software design services, as well as
-manufacturing support. We specialize in embedded solutions using Nerves and
-Elixir. Check us out at [https://protolux.io](https://protolux.io)
+Need help with your next embedded project? We're Protolux Electronics, a
+Luxembourg-based consultancy which provides hardware and embedded software
+design services, as well as manufacturing support. We specialize in embedded
+solutions using Nerves and Elixir. Check us out at
+[https://protolux.io](https://protolux.io)
